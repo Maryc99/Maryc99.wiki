@@ -1,4 +1,4 @@
-Welcome to the Maryc99 wiki!
+# Bienvenido a la wiki!
 
 ## Índice de navegación
 
